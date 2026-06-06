@@ -1,0 +1,14 @@
+吉虹颖个人主页静态文本资源
+
+这是服务器返回的 text/plain 类型响应。
+客户端请求 /about.txt 时，会把这段纯文本显示在响应体区域。
+
+可测试的静态资源包括：
+- /index.html
+- /style.css
+- /script.js
+- /hero-photo.jpg
+- /profile.png
+- /about.txt
+- /profile.json
+- /resume.pdf
